@@ -15,7 +15,7 @@ Example:
 $product_post_type = new PostType( 'product' );
 ```
 This example creates a post type named "Product".
-You do not need to describe all labels of post type, the WPKit will do it for you. But if for any reason you need to manually define certain labels, then you can easily do it:
+You do not need to describe all labels of post type, the WPKit will do it for you. But if, for any reason, you need to define certain labels, then you can easily do it:
 ```php
 $product_post_type = new PostType( 'product', __( 'Product' ), [
    'menu_name' => __( 'Shop' ), 
