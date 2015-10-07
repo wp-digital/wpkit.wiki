@@ -1,4 +1,3 @@
-# PostType  
 *namespace: WPKit\PostType*
 
 Wrapper class for [register_post_type](https://codex.wordpress.org/Function_Reference/register_post_type).  
