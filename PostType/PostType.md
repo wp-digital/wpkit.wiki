@@ -14,15 +14,13 @@ array $labels (optional) - [array](https://codex.wordpress.org/Function_Referenc
 
 Example:
 
-```
-<?php
+```php
 $product_post_type = new PostType( 'product' );
 $product_post_type->set_supports( ['title', 'editor', 'thumbnail'] );
 ```
 This example creates a post type named "Product", which will have: title, editor, and thumbnail.
 You do not need to describe all labels of post type, the WPKit will do it for you. But if for any reason you need to manually define certain labels, then you can easily do it:
-```
-<?php
+```php
 $product_post_type = new PostType( 'product', __( 'Product' ), [
    'menu_name' => __( 'Shop' ), 
    'add_new'   => __( 'Add New Product' ),  
@@ -53,8 +51,7 @@ Add custom column to posts listing table.
 
 Example:
 
-```
-<?php
+```php
 $product_post_type->add_column( 'Price', function( $column ) {
    echo get_post_meta( get_the_ID(), 'price', true );
 } );
