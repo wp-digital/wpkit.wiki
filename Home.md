@@ -2,5 +2,5 @@
 
 ### PostType
 
- * [PostType]
+ * [[Post Type|PostType]]
  
