@@ -10,7 +10,6 @@ string $singular_name - post type title (singular);
 array $labels (optional) - [array](https://codex.wordpress.org/Function_Reference/register_post_type#Arguments) of post type labels;
 
 Example:
-
 ```php
 $product_post_type = new PostType( 'product', __( 'Product' ) );
 ```
@@ -40,13 +39,12 @@ Icon can be defined in 3 ways:
 Attach [MetaBox](MetaBox) to post type.
 
 #### add_taxonomy( Taxonomy $taxonomy )
-Attach [Taxonomy](Taxonomy) to post type.
+Attach [[Taxonomy|Taxonomy]] to post type.
 
 #### add_column( $title, $function, $sortable = false, $position = -1 )
 Add custom column to posts listing table.
 
 Example:
-
 ```php
 $product_post_type->add_column( 'Price', function( $column ) {
    echo get_post_meta( get_the_ID(), 'price', true );
@@ -57,5 +55,5 @@ $product_post_type->add_column( 'Price', function( $column ) {
 Add thumbnail column to posts listing table.
 
 #### set_pluralize( $pluralize )
-set automatic pluralization.    
+Set automatic pluralization.    
 Default: true
